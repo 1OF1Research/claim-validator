@@ -1,0 +1,16 @@
+66ee8084c81bd6b771be922abd95045760205742ddb9a93c433d235b96950d36  ./LICENSE
+02a266cb32e060a4fd4c70bf06261b755b4856a070d475574962bfb5b7754622  ./README.md
+ea80c262bfb7166b5cbf67fe5aae5f0f83d8126eaf5ebc6159963a0f8d9c2830  ./TEST-RESULTS.txt
+c85d3750e84169057e4a2804106c50cb8d320632f66975720c4de1fb2ba475ee  ./claim-validator.rs
+477f680aa38490968a9105ecb7c81602584b856e755dfcc914d789a5bb9781c1  ./run-sample.sh
+e99b7656312e964d1b9f0893136e8a3fe6ed96a40811102132435a980f87f58b  ./sample/ledger.tsv
+ad0377587b323e378c8ac59d6fe25282d4215c587f8e45708c40426dd51590e4  ./sample/refs/census-cost-follows-entries.md
+0a6cf9393184f22c4caa07dd60de0cb8e4739bb1e9e612116cbe957ce2a77828  ./sample/refs/five-readings-that-lie.md
+2120c6ac5dca391bc7c581e0f7d35212b6a04e52feae8b1ed6308db33355c5e0  ./sample/refs/homelab-2026-12-12/homelab-readings-reference.md
+0e3e60b0ef3a6d916a811afd770bc3246484636422e64fc94c96de3106c6acd0  ./sample/sources/sample-record.txt
+8d50fb83540d6cfeca944f8d33ea943e61e7ff1e5bea1df1555c3a5b6d9d2d72  ./tests/hostile.py
+cef831b4e71cb9d30e3587e0b3c01414841cc61d366c36f2795bc961c63d9829  ./tests/hostile_distant.py
+ab45eeb5775a9f0f702d223a0d7b89f49fef7b7f316963d622d22010418c196f  ./tests/hostile_order.py
+66e690f9e929c64dc697f05deb8b31b9c55c552a0d0e3505af926dfff7328332  ./tests/hostile_position.py
+1d870317e6316894cfdfc0d4af1300a17608adb9617a60520be282fbaff27c56  ./tests/hostile_prose.py
+bacec39feb7a250c819106c63855b8d549b1670a207a10fd9ce31ac08745fa70  ./tests/hostile_setext.py

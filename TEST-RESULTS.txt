@@ -1,0 +1,43 @@
+Test results — staging run, 2026-12-19, Muse VM
+rustc 1.100.0 (0ef1bc386 2026-11-09), edition 2021
+claim-validator.rs is a byte-identical copy of the prose-position
+copy's main.rs (sha256 in MANIFEST.sha256).
+
+=== 1. Full run against the bundled sample (via ./run-sample.sh,
+which builds from the package source, then runs check and
+self-test) — exit 0 ===
+
+PASS files=3 token_rows=21 claim_rows=7 forbid_rows=2 count_rows=21 context_rows=8 name_rows=0 order_rows=8 heading_rows=8 prose_rows=10 proseorder_rows=10 prosepos_rows=10 tokens_census=17 tokens_readings=2 tokens_homelab=2
+ok clean-pass PASS files=3 token_rows=21 claim_rows=7 forbid_rows=2 count_rows=21 context_rows=8 name_rows=0 order_rows=8 heading_rows=8 prose_rows=10 proseorder_rows=10 prosepos_rows=10 tokens_census=17 tokens_readings=2 tokens_homelab=2
+ok second-run-exact byte-identical output
+ok stale-number refused; CONTEXT_MISMATCH census | A first | 262 | 1,924,995 | 35.674 | 13.049 s | 0 | 60 s, 2,000,000 entries | want 1 got 0
+ok over-scoped refused; OVERSCOPE homelab all Linux machines
+ok invented-traction refused; MISSING_COUNT readings 500
+ok swapped-numbers refused; CONTEXT_MISMATCH census | A first | 262 | 1,924,995 | 35.674 | 13.049 s | 0 | 60 s, 2,000,000 entries | want 1 got 0
+ok partial-limit-dropped refused; CONTEXT_MISMATCH census Run B's entry count is what was seen before one tree met its 30 second bound at 78,620 entries, so it is not that home directory's full entry count want 1 got 0
+sample check and self-test: PASS
+
+Self-test summary: 7 ok, 0 FAIL (clean-pass, second-run-exact,
+stale-number, over-scoped, invented-traction, swapped-numbers,
+partial-limit-dropped).
+
+=== 2. Hostile harness for this copy's closure
+(tests/hostile_position.py, mode=new, package binary) — exit 0 ===
+
+mode=new cases_run=13 fails=0
+
+All four crossing vehicles that passed the prose-order copy
+(a pinned sentence crossing one numeric unit, crossing two,
+the same move in the homelab fixture, and a crossing backward)
+refuse with PROSEPOS_MISMATCH. The two by-design passes
+(crossing a letter-free unit; reordering in a number-free
+block) still pass. Every control (prose reorder, word swap,
+addition, drop, stale number, negated claim) still refuses.
+
+=== 3. What was not run ===
+
+The other five harness scripts in tests/ were not re-run for
+this package; their standing results live in the closure
+records of the copies they belong to, and each plants named
+standing limits beside its refusals, so their case counts are
+read against those records, not as a single green number.
