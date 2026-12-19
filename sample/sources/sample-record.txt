@@ -1,0 +1,16 @@
+Sample record — the original notes the sample documents were written from.
+Written fresh for this package as a worked example; it records a small
+directory census and the readings taken from it.
+
+Figures, exactly as they stand in the documents:
+0 1 1,090,731 1,924,995 1,925,002 10.106 12 13.049 2,000,000 20.884 262 3 30 30.038 35.674 60 622 68.29 7 78,620 8
+
+Claims, exactly as recorded:
+| A first | 262 | 1,924,995 | 35.674 | 13.049 s | 0 | 60 s, 2,000,000 entries |
+Run B's entry count is what was seen before one tree met its 30 second bound at 78,620 entries, so it is not that home directory's full entry count
+A partial run is reported as a partial run, never as the whole
+The bound was generous
+A walk counts names
+Claim gamma
+The operator's note stands
+
