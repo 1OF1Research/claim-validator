@@ -1,0 +1,106 @@
+# kind	file	value	source	timestamp	scope	needle
+TOKEN	census	0	sample-record.txt	2026-12-19	sample worked example; figure as recorded	0
+TOKEN	census	1	sample-record.txt	2026-12-19	sample worked example; figure as recorded	1
+TOKEN	census	1,090,731	sample-record.txt	2026-12-19	sample worked example; figure as recorded	1,090,731
+TOKEN	census	1,924,995	sample-record.txt	2026-12-19	sample worked example; figure as recorded	1,924,995
+TOKEN	census	1,925,002	sample-record.txt	2026-12-19	sample worked example; figure as recorded	1,925,002
+TOKEN	census	10.106	sample-record.txt	2026-12-19	sample worked example; figure as recorded	10.106
+TOKEN	census	13.049	sample-record.txt	2026-12-19	sample worked example; figure as recorded	13.049
+TOKEN	census	2,000,000	sample-record.txt	2026-12-19	sample worked example; figure as recorded	2,000,000
+TOKEN	census	20.884	sample-record.txt	2026-12-19	sample worked example; figure as recorded	20.884
+TOKEN	census	262	sample-record.txt	2026-12-19	sample worked example; figure as recorded	262
+TOKEN	census	30	sample-record.txt	2026-12-19	sample worked example; figure as recorded	30
+TOKEN	census	30.038	sample-record.txt	2026-12-19	sample worked example; figure as recorded	30.038
+TOKEN	census	35.674	sample-record.txt	2026-12-19	sample worked example; figure as recorded	35.674
+TOKEN	census	60	sample-record.txt	2026-12-19	sample worked example; figure as recorded	60
+TOKEN	census	622	sample-record.txt	2026-12-19	sample worked example; figure as recorded	622
+TOKEN	census	68.29	sample-record.txt	2026-12-19	sample worked example; figure as recorded	68.29
+TOKEN	census	78,620	sample-record.txt	2026-12-19	sample worked example; figure as recorded	78,620
+TOKEN	readings	12	sample-record.txt	2026-12-19	sample worked example; figure as recorded	12
+TOKEN	readings	7	sample-record.txt	2026-12-19	sample worked example; figure as recorded	7
+TOKEN	homelab	3	sample-record.txt	2026-12-19	sample worked example; figure as recorded	3
+TOKEN	homelab	8	sample-record.txt	2026-12-19	sample worked example; figure as recorded	8
+CLAIM	census	| A first | 262 | 1,924,995 | 35.674 | 13.049 s | 0 | 60 s, 2,000,000 entries |	sample-record.txt	2026-12-19T12:00:00Z	sample worked example; claim as recorded	| A first | 262 | 1,924,995 | 35.674 | 13.049 s | 0 | 60 s, 2,000,000 entries |
+CLAIM	census	Run B's entry count is what was seen before one tree met its 30 second bound at 78,620 entries, so it is not that home directory's full entry count	sample-record.txt	2026-12-19T12:00:00Z	sample worked example; claim as recorded	Run B's entry count is what was seen before one tree met its 30 second bound at 78,620 entries, so it is not that home directory's full entry count
+CLAIM	census	A partial run is reported as a partial run, never as the whole	sample-record.txt	2026-12-19T12:00:00Z	sample worked example; claim as recorded	A partial run is reported as a partial run, never as the whole
+CLAIM	readings	The bound was generous	sample-record.txt	2026-12-19T12:00:00Z	sample worked example; claim as recorded	The bound was generous
+CLAIM	readings	A walk counts names	sample-record.txt	2026-12-19T12:00:00Z	sample worked example; claim as recorded	A walk counts names
+CLAIM	homelab	Claim gamma	sample-record.txt	2026-12-19T12:00:00Z	sample worked example; claim as recorded	Claim gamma
+CLAIM	homelab	The operator's note stands	sample-record.txt	2026-12-19T12:00:00Z	sample worked example; claim as recorded	The operator's note stands
+FORBID	*	all Linux machines	-	2026-12-19T12:00:00Z	OVERSCOPE:sample	-
+FORBID	*	500 downloads	-	2026-12-19T12:00:00Z	TRACTION:sample	-
+COUNT	census	0	-	2026-12-15	count=2	-
+COUNT	census	1	-	2026-12-15	count=1	-
+COUNT	census	1,090,731	-	2026-12-15	count=1	-
+COUNT	census	1,924,995	-	2026-12-15	count=1	-
+COUNT	census	1,925,002	-	2026-12-15	count=1	-
+COUNT	census	10.106	-	2026-12-15	count=1	-
+COUNT	census	13.049	-	2026-12-15	count=1	-
+COUNT	census	2,000,000	-	2026-12-15	count=3	-
+COUNT	census	20.884	-	2026-12-15	count=1	-
+COUNT	census	262	-	2026-12-15	count=2	-
+COUNT	census	30	-	2026-12-15	count=2	-
+COUNT	census	30.038	-	2026-12-15	count=1	-
+COUNT	census	35.674	-	2026-12-15	count=1	-
+COUNT	census	60	-	2026-12-15	count=2	-
+COUNT	census	622	-	2026-12-15	count=1	-
+COUNT	census	68.29	-	2026-12-15	count=1	-
+COUNT	census	78,620	-	2026-12-15	count=1	-
+COUNT	readings	12	-	2026-12-15	count=2	-
+COUNT	readings	7	-	2026-12-15	count=1	-
+COUNT	homelab	3	-	2026-12-15	count=1	-
+COUNT	homelab	8	-	2026-12-15	count=1	-
+CONTEXT	census	Run B's entry count is what was seen before one tree met its 30 second bound at 78,620 entries, so it is not that home directory's full entry count	-	2026-12-15	count=1	-
+CONTEXT	census	| A first | 262 | 1,924,995 | 35.674 | 13.049 s | 0 | 60 s, 2,000,000 entries |	-	2026-12-15	count=1	-
+CONTEXT	census	| A warm | 262 | 1,925,002 | 20.884 | 10.106 s | 0 | 60 s, 2,000,000 entries |	-	2026-12-15	count=1	-
+CONTEXT	census	| B partial | 622 | 1,090,731 | 68.29 | 30.038 s | 1 | 30 s, 2,000,000 entries |	-	2026-12-15	count=1	-
+ORDER	census	0:| A first | 262 | 1,924,995 | 35.674 | 13.049 s | 0 | 60 s, 2,000,000 entries |	-	2026-12-16	count=1	-
+ORDER	census	1:| A warm | 262 | 1,925,002 | 20.884 | 10.106 s | 0 | 60 s, 2,000,000 entries |	-	2026-12-16	count=1	-
+ORDER	census	2:| B partial | 622 | 1,090,731 | 68.29 | 30.038 s | 1 | 30 s, 2,000,000 entries |	-	2026-12-16	count=1	-
+ORDER	census	3:Run B's entry count is what was seen before one tree met its 30 second bound at 78,620 entries, so it is not that home directory's full entry count	-	2026-12-16	count=1	-
+HEADING	census	0:0:# Census cost follows entries — a worked example	-	2026-12-16	count=1	-
+HEADING	census	1:0:## Verified	-	2026-12-16	count=1	-
+HEADING	census	2:4:## Caveats	-	2026-12-16	count=1	-
+PROSE	census	0,1,1,090,731,1,924,995,1,925,002,10.106,13.049,2,000,000,20.884,262,30,30.038,35.674,60,622,68.29 :: | Run | Trees | Entries | Seconds | Slowest tree | Partial trees | Per-tree bound |	-	2026-12-17	count=1	-
+PROSEORDER	census	0:0,1,1,090,731,1,924,995,1,925,002,10.106,13.049,2,000,000,20.884,262,30,30.038,35.674,60,622,68.29 :: | Run | Trees | Entries | Seconds | Slowest tree | Partial trees | Per-tree bound |	-	2026-12-17	count=1	-
+PROSEPOS	census	0:0:0,1,1,090,731,1,924,995,1,925,002,10.106,13.049,2,000,000,20.884,262,30,30.038,35.674,60,622,68.29 :: | Run | Trees | Entries | Seconds | Slowest tree | Partial trees | Per-tree bound |	-	2026-12-19	count=1	-
+CONTEXT	readings	Reading 12 came from a tree walk that counted 12 units twice,	-	2026-12-15	count=1	-
+CONTEXT	readings	Reading 7 came from the summary line, which rounds used space	-	2026-12-15	count=1	-
+ORDER	readings	0:Reading 7 came from the summary line, which rounds used space	-	2026-12-16	count=1	-
+ORDER	readings	1:Reading 12 came from a tree walk that counted 12 units twice,	-	2026-12-16	count=1	-
+HEADING	readings	0:0:# Five readings that lie	-	2026-12-16	count=1	-
+HEADING	readings	1:0:## The readings	-	2026-12-16	count=1	-
+HEADING	readings	2:2:## What the readings miss	-	2026-12-16	count=1	-
+PROSE	readings	12 :: once under each of two names for the same file	-	2026-12-17	count=1	-
+PROSE	readings	7 :: The bound was generous	-	2026-12-17	count=1	-
+PROSE	readings	7 :: The note stayed plain	-	2026-12-17	count=1	-
+PROSE	readings	7 :: The operator	-	2026-12-17	count=1	-
+PROSE	readings	7 :: agreed	-	2026-12-17	count=1	-
+PROSE	readings	7 :: up to the nearest unit	-	2026-12-17	count=1	-
+PROSEORDER	readings	0:7 :: up to the nearest unit	-	2026-12-17	count=1	-
+PROSEORDER	readings	1:7 :: The bound was generous	-	2026-12-17	count=1	-
+PROSEORDER	readings	2:7 :: The operator	-	2026-12-17	count=1	-
+PROSEORDER	readings	3:7 :: agreed	-	2026-12-17	count=1	-
+PROSEORDER	readings	4:7 :: The note stayed plain	-	2026-12-17	count=1	-
+PROSEORDER	readings	5:12 :: once under each of two names for the same file	-	2026-12-17	count=1	-
+PROSEPOS	readings	0:1:7 :: up to the nearest unit	-	2026-12-19	count=1	-
+PROSEPOS	readings	1:1:7 :: The bound was generous	-	2026-12-19	count=1	-
+PROSEPOS	readings	2:1:7 :: The operator	-	2026-12-19	count=1	-
+PROSEPOS	readings	3:1:7 :: agreed	-	2026-12-19	count=1	-
+PROSEPOS	readings	4:1:7 :: The note stayed plain	-	2026-12-19	count=1	-
+PROSEPOS	readings	5:1:12 :: once under each of two names for the same file	-	2026-12-19	count=1	-
+CONTEXT	homelab	Homelab 8	-	2026-12-15	count=1	-
+CONTEXT	homelab	The caretaker visits 3 folders on a schedule and writes one	-	2026-12-15	count=1	-
+ORDER	homelab	0:Homelab 8	-	2026-12-16	count=1	-
+ORDER	homelab	1:The caretaker visits 3 folders on a schedule and writes one	-	2026-12-16	count=1	-
+HEADING	homelab	0:0:# Homelab readings reference	-	2026-12-16	count=1	-
+HEADING	homelab	1:0:## The machine	-	2026-12-16	count=1	-
+PROSE	homelab	3,8 :: Claim gamma	-	2026-12-17	count=1	-
+PROSE	homelab	3,8 :: One home machine, measured in place	-	2026-12-17	count=1	-
+PROSE	homelab	3,8 :: state file per visit	-	2026-12-17	count=1	-
+PROSEORDER	homelab	0:3,8 :: One home machine, measured in place	-	2026-12-17	count=1	-
+PROSEORDER	homelab	1:3,8 :: Claim gamma	-	2026-12-17	count=1	-
+PROSEORDER	homelab	2:3,8 :: state file per visit	-	2026-12-17	count=1	-
+PROSEPOS	homelab	0:0:3,8 :: One home machine, measured in place	-	2026-12-19	count=1	-
+PROSEPOS	homelab	1:1:3,8 :: Claim gamma	-	2026-12-19	count=1	-
+PROSEPOS	homelab	2:2:3,8 :: state file per visit	-	2026-12-19	count=1	-
